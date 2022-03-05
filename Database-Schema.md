@@ -1,1 +1,3 @@
-![Untitled](https://user-images.githubusercontent.com/89224301/156899974-62bf348a-4112-4cbc-84fa-5af530dea569.png)
+
+![Mason-Taylor-db-schema](https://user-images.githubusercontent.com/89224301/156899995-bebb2c3e-87c7-420f-b838-6c2b3e748d48.png)
+
