@@ -12,7 +12,7 @@
 * Only logged in users can edit a song information that they have uploaded
 
 # Playlists
-Logged in users have the ability to create new playlists
-Logged in users can update the name, image, and privacy of these playlists
-Logged in users can remove songs from their playlists
-Logged in users can delete playlists
+* Logged in users have the ability to create new playlists
+* Logged in users can update the name, image, and privacy of these playlists
+* Logged in users can remove songs from their playlists
+* Logged in users can delete playlists
