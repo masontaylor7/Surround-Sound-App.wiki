@@ -24,9 +24,9 @@ SurroundSound, a clone of [SoundCloud](https://soundcloud.com/), is a place wher
 6. Create a secured JWT_SECRET, and a PORT number
 7. In your package.json file within the `frontend` directory add the following `"proxy": "http://localhost:5000"` to your code, usually after the last comma separated object in the file. (`},`)
 8. While in your 'backend' folder:
-a. Create your database by running `npx dotenv sequelize db:create` 
-b. Migrate your tables by running `npx dotenv sequelize db:migrate`
-c. Seed your models with hardcoaded data `npx dotenv sequelize db:seed:all`
+* Create your database by running `npx dotenv sequelize db:create` 
+* Migrate your tables by running `npx dotenv sequelize db:migrate`
+* Seed your models with hardcoaded data `npx dotenv sequelize db:seed:all`
 9. Start the backend server by running `npm start`
 10. Navigate to your 'frontend' folder and also run `npm start` to begin it's server, which should be running on "http://localhost:3000"
 11. Application will be ready to use, feel free to use the convenient demo user "Devo" to test.
